@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Mundiales FIFA PRO</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<!-- 🌙 BOTÓN MODO OSCURO -->
+<button id="modoBtn" onclick="cambiarModo()">🌙</button>
+
+<!-- 🔝 HEADER -->
+<header>
+    <div class="menu-icon" onclick="toggleMenu()">☰</div>
+    <h1>🏆 Mundiales FIFA 1930 - 2022</h1>
+</header>
+
+<!-- 📅 MENÚ DE AÑOS -->
+<nav id="menu">
+    <ul id="listaAnios"></ul>
+</nav>
+
+<!-- 🔍 BUSCADOR -->
+<div class="buscador">
+    <input type="number" id="buscador" placeholder="Buscar año (ej: 2014)">
+    <button onclick="buscarMundial()">Buscar</button>
+</div>
+
+<!-- 📊 CONTENIDO DINÁMICO -->
+<main id="contenido"></main>
+
+<!-- 🔻 FOOTER -->
+<footer>
+    <p>Proyecto Mundiales FIFA - Nivel ULTRA PRO</p>
+    <p>Alumno: Tu nombre</p>
+    <p>Año: 2026</p>
+</footer>
+
+<!-- ⚙️ SCRIPT -->
+<script src="script.js"></script>
+
+</body>
+</html>

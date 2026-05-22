@@ -1,0 +1,172 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    transition: 0.4s;
+}
+
+/* 🔝 HEADER */
+header {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* 📋 MENU */
+#menu {
+    display: none;
+    background: #333;
+}
+
+#menu ul {
+    list-style: none;
+    padding: 0;
+}
+
+#menu a {
+    color: white;
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+}
+
+#menu a:hover {
+    background: #555;
+}
+
+/* 🔍 BUSCADOR */
+.buscador {
+    text-align: center;
+    margin: 10px;
+}
+
+/* 📦 SECCIONES */
+.mundial {
+    margin: 20px;
+    padding: 20px;
+    border-radius: 12px;
+    transition: 0.4s;
+    color: white;
+}
+
+/* 🖼️ IMAGEN */
+img {
+    width: 120px;
+    display: block;
+    margin: auto;
+}
+
+/* 📊 TABLAS */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th {
+    background: rgba(0,0,0,0.3);
+    color: white;
+    padding: 8px;
+}
+
+td {
+    padding: 8px;
+    text-align: center;
+    background: rgba(255,255,255,0.1);
+}
+
+/* 🏆 MVP DESTACADO */
+.mvp {
+    background: gold;
+    color: black;
+    font-weight: bold;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+/* 🔻 FOOTER */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* 🌙 MODO OSCURO */
+.dark {
+    background: #121212;
+    color: white;
+}
+
+.dark .mundial {
+    filter: brightness(0.8);
+}
+
+/* 🔥 BOTON MODO */
+#modoBtn {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    background: gold;
+    border: none;
+    padding: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+#modoBtn:hover {
+    transform: scale(1.2);
+}
+
+/* 🌍 COLORES POR SEDE */
+
+/* Uruguay */
+.uruguay { background: #0a2a66; }
+
+/* Italia */
+.italia { background: #2e7d32; }
+
+/* Francia */
+.francia { background: #1e3a8a; }
+
+/* Brasil */
+.brasil { background: #2e7d32; }
+
+/* Suiza */
+.suiza { background: #b71c1c; }
+
+/* Suecia */
+.suecia { background: #1565c0; }
+
+/* Chile */
+.chile { background: #b71c1c; }
+
+/* Inglaterra */
+.inglaterra { background: #4e342e; }
+
+/* México */
+.mexico { background: #1b5e20; }
+
+/* Alemania */
+.alemania { background: #212121; }
+
+/* Argentina */
+.argentina { background: #0288d1; }
+
+/* España */
+.espana { background: #fbc02d; }
+
+/* EEUU */
+.eeuu { background: #37474f; }
+
+/* Corea-Japón */
+.corea { background: #6a1b9a; }
+
+/* Sudáfrica */
+.sudafrica { background: #004d40; }
+
+/* Rusia */
+.rusia { background: #880e4f; }
+
+/* Qatar */
+.qatar { background: #6a1b1a; }
